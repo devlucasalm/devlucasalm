@@ -10,7 +10,7 @@ Tenho formação em **Curso Técnico em Informática** e cursando **Analise e De
 Sou apaixonado por **tecnologia, programação e aprendizado**, e gosto de criar projetos práticos para evoluir minhas habilidades.  
 Atualmente venho desenvolvendo projetos web e explorando tecnologias modernas do ecossistema Typescript e C#.
 
-Também estou desenvolvendo projetos próprios, como o **Nexo Finances**, um app mobile focado em finaças pessoais.
+Também estou desenvolvendo projetos próprios, como o **Plure IA**, um app de Atendimento com IA.
 
 ---
 
